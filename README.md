@@ -204,7 +204,8 @@ Step 4: Open VS Code
 
 Open Flight-Data-Analysis in Vs Code 
 
-Navigate to: Python/Project 3 flights delay.py and execute the code to explore complete analysis.
+Navigate to: Python/Project 3 flights delay.py
+             Python/Project 3 Weather.py and execute the code to explore complete analysis.
 
 📚 Skills Demonstrated
 Python Programming
