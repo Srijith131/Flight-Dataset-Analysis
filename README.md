@@ -49,9 +49,10 @@ Flight-Delay-Analysis/
 │
 ├── Dashboard/
 │   └── Flight Sheet Project 3.pbix
+        Weather Sheet Project 3.pbix
 │
 ├── Images/
-│   └── dashboard_preview.png
+│   └── Screenshot.png
 │
 └── README.md
 🔍 Project Workflow
@@ -180,7 +181,10 @@ Interactive dashboard development using Power BI.
 Converting raw data into meaningful business insights.
 
 📸 Dashboard Preview
-<!-- Add your dashboard screenshot inside the Images folder -->
+<img width="1217" height="613" alt="image" src="https://github.com/user-attachments/assets/e1b97bc7-6386-4b90-9d9d-4b51fe780e31" />
+
+<img width="1225" height="622" alt="Screenshot 2026-11-30 122250" src="https://github.com/user-attachments/assets/265d9d4c-1f88-450e-b08e-de0294e3959d" />
+
 
 ⚙️ How to Run This Project
 Follow these steps to run the project locally:
