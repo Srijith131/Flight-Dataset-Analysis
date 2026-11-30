@@ -38,9 +38,10 @@ Flight-Delay-Analysis/
 │
 ├── Dataset/
 │   └── Airport_Flight_Delay_Dataset.xlsx
+      └── Cleanedfile.xlsx
 │
-├── VS Code/
-│   └── Project 3 flights delay.py,
+├── Python /
+│   └── Project 3 flights delay.py
         Project 3 Weather.py 
 
 │
@@ -190,19 +191,20 @@ Converting raw data into meaningful business insights.
 Follow these steps to run the project locally:
 
 Step 1: Clone the Repository
+git clone :https://github.com/Srijith131/Flight-Dataset-Analysis.git
 
-git clone :https://github.com/Srijith131
 Step 2: Navigate to the Project Folder
+cd Flight-Data-analysis
 
-cd Cleanedfile.xlsx
 Step 3: Install Required Libraries
-
 pip install pandas numpy matplotlib seaborn 
  
 VS Code
 Step 4: Open VS Code
 
-Open Flight_Delay_Analysis.py and execute the code to explore the analysis.
+Open Flight-Data-Analysis in Vs Code 
+
+Navigate to: Python/Project 3 flights delay.py and execute the code to explore complete analysis.
 
 📚 Skills Demonstrated
 Python Programming
@@ -228,6 +230,6 @@ Data-Driven Decision Making
 👩‍💻 Author
 Srijith Nair
 
-Aspiring Data Analyst | Python | SQL | Power BI | Data Visualization
+Aspiring Data Science/Data Analyst | Python | SQL | Power BI | Data Visualization
 
 📌 Interested in transforming raw data into meaningful insights and solving real-world business problems through data analytics
