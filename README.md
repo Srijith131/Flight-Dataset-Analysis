@@ -187,10 +187,10 @@ Follow these steps to run the project locally:
 
 Step 1: Clone the Repository
 
-git clone :
+git clone :https://github.com/Srijith131
 Step 2: Navigate to the Project Folder
 
-cd 
+cd Cleanedfile.xlsx
 Step 3: Install Required Libraries
 
 pip install pandas numpy matplotlib seaborn 
