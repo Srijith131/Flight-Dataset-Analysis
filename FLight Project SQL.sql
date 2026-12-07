@@ -148,7 +148,7 @@ WHERE origin='DEL';
 #find all cancelled flights
 SELECT *
 FROM flights
-WHERE cancelled='YES';
+WHERE cancelled=TRUE;
 #find flights with departure delay of more than 30 minutes
 SELECT *
 FROM flights
