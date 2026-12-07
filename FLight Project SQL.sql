@@ -1,5 +1,5 @@
-CREATE DATABASE AirportttttttTtttttttttttttttttttt;
-USE AirportttttttttttttTtttttttttttttt;
+CREATE DATABASE Airport;
+USE Airport;
 CREATE TABLE flights(
 airline VARCHAR(50) NOT NULL,
 flightid VARCHAR(50) NOT NULL,
