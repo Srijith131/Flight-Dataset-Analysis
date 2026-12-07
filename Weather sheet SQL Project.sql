@@ -1,5 +1,5 @@
-CREATE DATABASE weatherrrrrrrrrrrrrrrrrrrr;
-USE weatherrrrrrrrrrrrrrrrrrrr;
+CREATE DATABASE weather;
+USE weather;
  CREATE TABLE weather (
     Date DATE,
     Airport VARCHAR(10),
